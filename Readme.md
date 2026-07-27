@@ -25,12 +25,16 @@ The focus isn't just "knowing" these technologies — it's being able to **think
 ```
 30-days-frontend-mastery/
 ├─ Day-01/
-│  ├─ index.html
-│  └─ style.css
+│  ├─ Task_01/
+│  │  ├─ index.html
+│  │  └─ style.css
+│  └─ Task_02/
+│     ├─ index.html
+│     └─ style.css
 ├─ Day-02/
 ├─ Day-03/
-├─ ...
-└─ README.md
+└─ Readme.md
+
 ```
 
 Each `Day-XX` folder contains the code files relevant to that day's task(s) (HTML/CSS, Tailwind, JS, TS, or React as applicable).
@@ -65,6 +69,7 @@ Each `Day-XX` folder contains the code files relevant to that day's task(s) (HTM
 | Day | Task | Technology | Topic | Level | Status |
 |-----|------|------------|-------|-------|--------|
 | 1   | 1    | HTML/CSS   | Flexbox Centering (height % + justify/align properties) | Basic | ✅ Solved |
+| 1   | 2    | HTML/CSS   | Horizontal Navbar (list-style, text-decoration, float+flex conflict) | Basic | ✅ Solved |
 
 **Status Legend:** ✅ Solved &nbsp;|&nbsp; 🟡 Solved with hint &nbsp;|&nbsp; 🔴 Attempted / In Progress
 
