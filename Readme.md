@@ -72,6 +72,7 @@ Each `Day-XX` folder contains the code files relevant to that day's task(s) (HTM
 | 1   | 2    | HTML/CSS   | Horizontal Navbar (list-style, text-decoration, float+flex conflict) | Basic | ✅ Solved |
 | 1   | 3    | HTML/CSS   | Responsive Image in Card (width 100%, height auto, max-width) | Basic | ✅ Solved |
 | 2   | 4    | HTML/CSS   | Notification Badge (position relative + absolute pattern) | Basic | ✅ Solved |
+| 2   | 5    | HTML/CSS   | Z-index Stacking Order (overlapping cards) | Basic | ✅ Solved |
 
 **Status Legend:** ✅ Solved &nbsp;|&nbsp; 🟡 Solved with hint &nbsp;|&nbsp; 🔴 Attempted / In Progress
 
