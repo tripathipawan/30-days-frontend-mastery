@@ -55,7 +55,7 @@ Each `Day-XX` folder contains the code files relevant to that day's task(s) (HTM
 
 | Technology     | Basic | Medium | Advanced | Total |
 |----------------|:-----:|:------:|:--------:|:-----:|
-| HTML & CSS     | 4     | 4      | 7        | 15    |
+| HTML & CSS     | 5     | 4      | 7        | 15    |
 | Tailwind CSS   | 4     | 4      | 7        | 15    |
 | JavaScript     | 5     | 5      | 7        | 17    |
 | TypeScript     | 5     | 5      | 7        | 17    |
@@ -73,6 +73,7 @@ Each `Day-XX` folder contains the code files relevant to that day's task(s) (HTM
 | 1   | 3    | HTML/CSS   | Responsive Image in Card (width 100%, height auto, max-width) | Basic | ✅ Solved |
 | 2   | 4    | HTML/CSS   | Notification Badge (position relative + absolute pattern) | Basic | ✅ Solved |
 | 2   | 5    | HTML/CSS   | Z-index Stacking Order (overlapping cards) | Basic | ✅ Solved |
+| 2   | 6    | HTML/CSS   | CSS Grid Gallery (grid-template, column span, gap) | Medium | ✅ Solved |
 
 **Status Legend:** ✅ Solved &nbsp;|&nbsp; 🟡 Solved with hint &nbsp;|&nbsp; 🔴 Attempted / In Progress
 

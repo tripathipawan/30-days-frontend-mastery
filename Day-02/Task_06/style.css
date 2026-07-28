@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 150px);
+  gap: 10px;
+  padding: 20px;
+  max-width: 700px;
+  margin: 40px auto;
+}
+
+.item {
+  background-color: #2d7dd2;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  border-radius: 8px;
+}
+
+
+.featured {
+  grid-column-start: 1;
+  grid-column-end: 3;
+}
