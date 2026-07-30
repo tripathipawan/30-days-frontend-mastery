@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.banner {
+  height: 300px;
+  background-color: #2d7dd2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  clip-path: polygon(0 0, 100% 0, 100% 80%, 0% 100%);
+  color: white;
+  font-size: 32px;
+}
+
+.content {
+  padding: 40px;
+  text-align: center;
+}

@@ -78,6 +78,7 @@ Each `Day-XX` folder contains the code files relevant to that day's task(s) (HTM
 | 3   | 8    | HTML/CSS   | Button Hover Transition (transition: all) | Medium | ✅ Solved |
 | 3   | 9    | HTML/CSS   | Dashboard Layout (max-width, flex navbar, grid 2x2, flex-column card) | Advanced | ✅ Solved |
 | 4   | 10   | HTML/CSS   | Loading Spinner (@keyframes, infinite, linear timing) | Advanced | ✅ Solved |
+| 4   | 11   | HTML/CSS   | Diagonal Banner (clip-path polygon, bottom edge angle) | Medium | ✅ Solved |
 
 **Status Legend:** ✅ Solved &nbsp;|&nbsp; 🟡 Solved with hint &nbsp;|&nbsp; 🔴 Attempted / In Progress
 
