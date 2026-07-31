@@ -80,6 +80,7 @@ Each `Day-XX` folder contains the code files relevant to that day's task(s) (HTM
 | 4   | 10   | HTML/CSS   | Loading Spinner (@keyframes, infinite, linear timing) | Advanced | ✅ Solved |
 | 4   | 11   | HTML/CSS   | Diagonal Banner (clip-path polygon, bottom edge angle) | Medium | ✅ Solved |
 | 4   | 12   | HTML/CSS   | Custom List Bullets (::before pseudo-element) | Medium | ✅ Solved |
+| 5   | 13   | JavaScript | Grade Calculator (for loop off-by-one, undefined error) | Basic | ✅ Solved |
 
 **Status Legend:** ✅ Solved &nbsp;|&nbsp; 🟡 Solved with hint &nbsp;|&nbsp; 🔴 Attempted / In Progress
 
